@@ -1,6 +1,7 @@
 Meta.AppConfigId=28dddedc-dabf-455c-b65f-081aa433dceb
 Meta.DisplayName=Fighter
 Meta.Description=Fighter game server
+Meta.DisplayImageSource=url: https://placehold.co/600x400/1d2b53/ffffff.png?text=Fighter+Server
 Meta.OS=Linux
 Meta.AarchSupport=None
 Meta.Arch=x86_64
