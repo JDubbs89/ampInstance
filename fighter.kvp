@@ -1,5 +1,5 @@
-Meta.DisplayName=Super Smash Nock
-Meta.Description=Dedicated lobby and input relay server for the 2D platform fighter (2-8 players, rollback netcode)
+Meta.DisplayName=Super Smashnock Server
+Meta.Description=Dedicated lobby and input relay server for Super Smashnock, a 2D platform fighter (2-8 players, rollback netcode)
 Meta.OS=Linux
 Meta.AarchSupport=None
 Meta.Arch=x86_64
@@ -9,7 +9,7 @@ Meta.ConfigRoot=fighter.kvp
 Meta.MinAMPVersion=2.5.0.0
 Meta.SpecificDockerImage=cubecoders/ampbase:debian
 Meta.ContainerPolicy=Supported
-App.DisplayName=2D Fighter
+App.DisplayName=Super Smashnock
 App.RootDir=./fighter/
 App.BaseDirectory=./fighter/
 App.ExecutableLinux=/bin/bash
