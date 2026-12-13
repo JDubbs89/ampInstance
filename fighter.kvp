@@ -38,7 +38,7 @@ App.ExecutableLinux=/bin/bash
 App.WorkingDir=serverfiles
 App.LinuxCommandLineArgs=
 App.WindowsCommandLineArgs=
-App.CommandLineArgs={{$FullBaseDir}}run.sh --port={{$GamePort}} {{$FormattedArgs}}
+App.CommandLineArgs={{$FullBaseDir}}run.sh --headless -- --port={{$GamePort}} {{$FormattedArgs}}
 App.UseLinuxIOREDIR=False
 App.AppSettings={}
 App.EnvironmentVariables={"LD_LIBRARY_PATH":"{{$FullBaseDir}}linux64:{{$FullRootDir}}linux64:%LD_LIBRARY_PATH%"}
