@@ -1,34 +1,33 @@
 [
-  {
-    "DisplayName": "Input delay (frames)",
-    "Category": "Server:settings",
-    "Subcategory": "Netcode:network_check:1",
-    "Description": "Frames of input delay for every match. 2 suits most connections; raise to 3-4 for players far away.",
-    "Keywords": "delay,lag,netcode",
-    "FieldName": "delay",
-    "InputType": "number",
-    "MinValue": "0",
-    "MaxValue": "8",
-    "ParamFieldName": "delay",
-    "DefaultValue": "2",
-    "EnumValues": {}
-  },
-  {
-    "DisplayName": "Arena",
-    "Category": "Server:settings",
-    "Subcategory": "Netcode:network_check:1",
-    "Description": "Starting arena for the lobby. Auto picks by player count (Rooftop 2, Plaza 3-4, Park 5-6, Warehouse 7-8). Players can still change it with Up/Down in the lobby.",
-    "Keywords": "arena,stage,map",
-    "FieldName": "arena",
-    "InputType": "enum",
-    "ParamFieldName": "arena",
-    "DefaultValue": "auto",
-    "EnumValues": {
-      "auto": "Auto (by player count)",
-      "rooftop": "Rooftop (small)",
-      "plaza": "Plaza (medium)",
-      "park": "Park (large)",
-      "warehouse": "Warehouse (huge)"
+    {
+        "DisplayName": "Input delay (frames)",
+        "Category": "Server:settings",
+        "Subcategory": "Netcode:network_check:1",
+        "Description": "Frames of input delay for every match. 2 suits most connections; raise to 3-4 for players far away.",
+        "Keywords": "delay,lag,netcode",
+        "FieldName": "delay",
+        "InputType": "number",
+        "MinValue": 0,
+        "MaxValue": 8,
+        "ParamFieldName": "delay",
+        "DefaultValue": "2"
+    },
+    {
+        "DisplayName": "Arena",
+        "Category": "Server:settings",
+        "Subcategory": "Netcode:network_check:1",
+        "Description": "Starting arena for the lobby. Auto picks by player count (Rooftop 2, Plaza 3-4, Park 5-6, Warehouse 7-8). Players can still change it with Up/Down in the lobby.",
+        "Keywords": "arena,stage,map",
+        "FieldName": "arena",
+        "InputType": "enum",
+        "ParamFieldName": "arena",
+        "DefaultValue": "auto",
+        "EnumValues": {
+            "auto": "Auto (by player count)",
+            "rooftop": "Rooftop (small)",
+            "plaza": "Plaza (medium)",
+            "park": "Park (large)",
+            "warehouse": "Warehouse (huge)"
+        }
     }
-  }
 ]

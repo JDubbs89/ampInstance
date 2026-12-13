@@ -1,9 +1,9 @@
 [
-  {
-    "Protocol": "UDP",
-    "Port": 25569,
-    "Ref": "GamePort",
-    "Name": "Game Port",
-    "Description": "UDP port players join on (Join online match -> this server's address and port)"
-  }
+    {
+        "Protocol": "UDP",
+        "Port": 25569,
+        "Ref": "GamePort",
+        "Name": "Game Port",
+        "Description": "UDP port players join on (Join online match -> this server's address and port)"
+    }
 ]
