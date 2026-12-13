@@ -1,4 +1,4 @@
-Meta.DisplayName=2D Fighter Server
+Meta.DisplayName=Super Smash Nock
 Meta.Description=Dedicated lobby and input relay server for the 2D platform fighter (2-8 players, rollback netcode)
 Meta.OS=Linux
 Meta.AarchSupport=None
