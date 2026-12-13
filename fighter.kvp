@@ -34,11 +34,11 @@ App.StoresSupported=None
 App.StoreSpecificSettings={}
 App.StoreDownloadLocations={}
 App.ExecutableWin=serverfiles\
-App.ExecutableLinux=serverfiles//bin/bash
-App.WorkingDir=serverfiles
+App.ExecutableLinux=fighter_server.x86_64
+App.WorkingDir=
 App.LinuxCommandLineArgs=
 App.WindowsCommandLineArgs=
-App.CommandLineArgs={{$FullBaseDir}}run.sh --port={{$GamePort}} {{$FormattedArgs}}
+App.CommandLineArgs=--headless -- --port={{$GamePort}} {{$FormattedArgs}}
 App.UseLinuxIOREDIR=False
 App.AppSettings={}
 App.EnvironmentVariables={"LD_LIBRARY_PATH":"{{$FullBaseDir}}linux64:{{$FullRootDir}}linux64:%LD_LIBRARY_PATH%"}
