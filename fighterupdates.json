@@ -1,0 +1,9 @@
+[
+  {
+    "UpdateStageName": "Make the server executable",
+    "UpdateSourcePlatform": "Linux",
+    "UpdateSource": "SetExecutableFlag",
+    "UpdateSourceArgs": "{{$FullBaseDir}}fighter_server.x86_64",
+    "SkipOnFailure": true
+  }
+]
