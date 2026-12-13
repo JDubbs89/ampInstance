@@ -1,6 +1,9 @@
 {
   "id": "d8a09699-b14d-4769-afcc-f41210d3b23c",
-  "origin": "JDubbs89",
+  "authors": ["JDubbs89"],
+  "origin": "https://github.com/JDubbs89/ampInstance.git",
   "url": "https://github.com/JDubbs89/ampInstance",
-  "prefix": "JDubbs89"
+  "imagefile": "",
+  "prefix": "JDubbs89",
+  "repotype": "AppTemplates"
 }
