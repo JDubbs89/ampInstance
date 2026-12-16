@@ -1,9 +1,17 @@
 [
     {
+        "UpdateStageName": "Download Super Smashnock server from FLSReleases",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://raw.githubusercontent.com/JDubbs89/FLSReleases/main/games/super-smashnock/builds/super-smashnock-linux-server.zip",
+        "UnzipUpdateSource": true,
+        "OverwriteExistingFiles": true
+    },
+    {
         "UpdateStageName": "Make the server executable",
         "UpdateSourcePlatform": "Linux",
         "UpdateSource": "SetExecutableFlag",
         "UpdateSourceArgs": "{{$FullBaseDir}}fighter_server.x86_64",
-        "SkipOnFailure": true
+        "SkipOnFailure": false
     }
 ]
