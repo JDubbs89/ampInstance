@@ -29,16 +29,16 @@ Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
 App.DisplayName=Fighter
 App.RootDir=./fighter/
-App.BaseDirectory=./fighter/
+App.BaseDirectory=./fighter/serverfiles/
 App.StoresSupported=None
 App.StoreSpecificSettings={}
 App.StoreDownloadLocations={}
 App.ExecutableWin=serverfiles\
 App.ExecutableLinux=/usr/bin/stdbuf
-App.WorkingDir=.
+App.WorkingDir=serverfiles
 App.LinuxCommandLineArgs=
 App.WindowsCommandLineArgs=
-App.CommandLineArgs=-oL {{$FullBaseDir}}fighter_server.x86_64 --headless -- --port={{$GamePort}} {{$FormattedArgs}}
+App.CommandLineArgs=-oL {{$FullBaseDir}}fighter_server.x86_64 --headless -- --port={{$GamePort}} --players-dir="{{$FullRootDir}}players" {{$FormattedArgs}}
 App.UseLinuxIOREDIR=False
 App.AppSettings={}
 App.EnvironmentVariables={"LD_LIBRARY_PATH":"{{$FullBaseDir}}linux64:{{$FullRootDir}}linux64:%LD_LIBRARY_PATH%"}

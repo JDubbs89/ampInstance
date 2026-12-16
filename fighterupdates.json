@@ -1,9 +1,16 @@
 [
     {
+        "UpdateStageName": "Create server binaries directory",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "CreateDirectory",
+        "UpdateSourceArgs": "{{$FullBaseDir}}"
+    },
+    {
         "UpdateStageName": "Download Super Smashnock server from FLSReleases",
         "UpdateSourcePlatform": "Linux",
         "UpdateSource": "FetchURL",
         "UpdateSourceData": "https://raw.githubusercontent.com/JDubbs89/FLSReleases/main/games/super-smashnock/builds/super-smashnock-linux-server.zip",
+        "UpdateSourceTarget": "{{$FullBaseDir}}",
         "UnzipUpdateSource": true,
         "OverwriteExistingFiles": true
     },
