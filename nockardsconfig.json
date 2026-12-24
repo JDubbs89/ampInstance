@@ -1,34 +1,35 @@
 [
     {
         "DisplayName": "Server name",
-        "Category": "Nockards",
-        "Description": "What this server is called",
+        "Category": "Server:settings",
+        "Subcategory": "Nockards:style:1",
+        "Description": "What this server is called.",
         "Keywords": "name",
         "FieldName": "ServerName",
         "InputType": "text",
         "ParamFieldName": "name",
         "IncludeInCommandLine": true,
         "SkipIfEmpty": true,
-        "DefaultValue": "Nockards server",
-        "EnumValues": {}
+        "DefaultValue": "Nockards server"
     },
     {
         "DisplayName": "Invite code",
-        "Category": "Nockards",
-        "Description": "Friends type this once to make their account. Leave it empty to use the code in data/server.cfg",
+        "Category": "Server:settings",
+        "Subcategory": "Nockards:style:1",
+        "Description": "Friends type this once to make their account. Leave it empty to use the code in data/server.cfg.",
         "Keywords": "invite",
         "FieldName": "InviteCode",
         "InputType": "text",
         "ParamFieldName": "invite",
         "IncludeInCommandLine": true,
         "SkipIfEmpty": true,
-        "DefaultValue": "",
-        "EnumValues": {}
+        "DefaultValue": ""
     },
     {
         "DisplayName": "Most tables",
-        "Category": "Nockards",
-        "Description": "How many matches can be played at the same time",
+        "Category": "Server:settings",
+        "Subcategory": "Nockards:style:1",
+        "Description": "How many matches can be played at the same time.",
         "Keywords": "max-tables",
         "FieldName": "MaxTables",
         "InputType": "number",
@@ -36,8 +37,7 @@
         "IncludeInCommandLine": true,
         "SkipIfEmpty": true,
         "DefaultValue": "10",
-        "EnumValues": {},
-        "MinValue": "1",
-        "MaxValue": "50"
+        "MinValue": 1,
+        "MaxValue": 50
     }
 ]

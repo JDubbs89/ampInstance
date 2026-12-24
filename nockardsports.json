@@ -1,9 +1,9 @@
 [
     {
         "Protocol": "UDP",
-        "Port": 24114,
+        "Port": 25572,
         "Ref": "GamePort",
         "Name": "Game Port",
-        "Description": "Port for game traffic"
+        "Description": "UDP port players join on"
     }
 ]

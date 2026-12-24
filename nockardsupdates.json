@@ -1,6 +1,22 @@
 [
     {
-        "UpdateStageName": "Allow the server to run",
+        "UpdateStageName": "Create server folder",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "CreateDirectory",
+        "UpdateSourceArgs": "{{$FullBaseDir}}"
+    },
+    {
+        "UpdateStageName": "Unpack nockards-server-linux.zip (upload it to the nockards folder first)",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "ExtractArchive",
+        "UpdateSourceData": "nockards-server-linux.zip",
+        "UpdateSourceTarget": "{{$FullBaseDir}}",
+        "OverwriteExistingFiles": true,
+        "DeleteAfterExtract": false,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Make the server executable",
         "UpdateSourcePlatform": "Linux",
         "UpdateSource": "SetExecutableFlag",
         "UpdateSourceArgs": "{{$FullBaseDir}}nockards_server.x86_64",
