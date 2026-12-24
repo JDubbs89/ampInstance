@@ -1,0 +1,9 @@
+[
+    {
+        "UpdateStageName": "Allow the server to run",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "SetExecutableFlag",
+        "UpdateSourceArgs": "{{$FullBaseDir}}nockards_server.x86_64",
+        "SkipOnFailure": false
+    }
+]
