@@ -12,7 +12,8 @@
         "IncludeInCommandLine": false,
         "Required": true,
         "EnumValues": {
-            "fls-test": "FLS Test"
+            "fls-test": "FLS Test",
+            "card-table": "Card Table"
         }
     },
     {
