@@ -12,7 +12,8 @@
         "IncludeInCommandLine": false,
         "Required": true,
         "EnumValues": {
-            "card-table": "Card Table"
+            "card-table": "Card Table",
+            "fear-the-nock": "Fear the Nock"
         }
     },
     {
