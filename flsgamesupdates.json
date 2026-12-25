@@ -1,0 +1,25 @@
+[
+    {
+        "UpdateStageName": "Create the game's folder",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "CreateDirectory",
+        "UpdateSourceArgs": "{{$FullBaseDir}}{{Game}}"
+    },
+    {
+        "UpdateStageName": "Download the game's server from FLSReleases",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://github.com/JDubbs89/FLSReleases/releases/download/{{Game}}-{{Version}}/{{Game}}-linux-server.zip",
+        "UpdateSourceTarget": "{{$FullBaseDir}}{{Game}}",
+        "UnzipUpdateSource": true,
+        "OverwriteExistingFiles": true,
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Make the server executable",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "SetExecutableFlag",
+        "UpdateSourceArgs": "{{$FullBaseDir}}{{Game}}/{{Game}}-server.x86_64",
+        "SkipOnFailure": false
+    }
+]
