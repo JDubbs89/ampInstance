@@ -1,0 +1,40 @@
+# Keeps the FLS Games template's Game dropdown equal to the game servers FLSReleases has released.
+# See .github/scripts/sync_fls_games.py. In AMP, Fetch the configuration repository afterwards to
+# see a new game.
+name: Sync the FLS Games dropdown
+
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+  # For a game's release workflow to call later, so a new game shows up without waiting.
+  repository_dispatch:
+    types: [fls-release]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-fls-games
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Read FLSReleases and update the dropdown
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/sync_fls_games.py
+      - name: Commit a change
+        run: |
+          set -eo pipefail
+          if git diff --quiet -- flsgamesconfig.json; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync the FLS Games dropdown with FLSReleases" -- flsgamesconfig.json
+          git push
