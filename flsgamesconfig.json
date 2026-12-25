@@ -1,0 +1,70 @@
+[
+    {
+        "DisplayName": "Game",
+        "Category": "Server:settings",
+        "Subcategory": "Game:casino:1",
+        "Description": "The game this server runs. After changing it: stop the server, press Update, then start it. Each game keeps its own data.",
+        "Keywords": "game,switch",
+        "FieldName": "Game",
+        "InputType": "enum",
+        "DefaultValue": "fls-test",
+        "ParamFieldName": "Game",
+        "IncludeInCommandLine": false,
+        "Required": true,
+        "EnumValues": {
+            "fls-test": "FLS Test"
+        }
+    },
+    {
+        "DisplayName": "Version",
+        "Category": "Server:settings",
+        "Subcategory": "Game:casino:1",
+        "Description": "current is the newest release. To go back, type an older one such as v1.2.0 (FLSReleases keeps the newest 3 of each game), then press Update.",
+        "Keywords": "version,release,rollback",
+        "FieldName": "Version",
+        "InputType": "text",
+        "DefaultValue": "current",
+        "ParamFieldName": "Version",
+        "IncludeInCommandLine": false,
+        "Required": true
+    },
+    {
+        "DisplayName": "Server name",
+        "Category": "Server:settings",
+        "Subcategory": "Game:casino:1",
+        "Description": "The name players see, in games that show one.",
+        "Keywords": "name",
+        "FieldName": "ServerName",
+        "InputType": "text",
+        "DefaultValue": "Fragnock server",
+        "ParamFieldName": "server-name",
+        "IncludeInCommandLine": true,
+        "SkipIfEmpty": true
+    },
+    {
+        "DisplayName": "Most players",
+        "Category": "Server:settings",
+        "Subcategory": "Game:casino:1",
+        "Description": "The most players at once. A game may have a lower limit of its own.",
+        "Keywords": "players,max",
+        "FieldName": "$MaxUsers",
+        "InputType": "number",
+        "DefaultValue": "8",
+        "ParamFieldName": "max-players",
+        "IncludeInCommandLine": true,
+        "MinValue": 1,
+        "MaxValue": 128
+    },
+    {
+        "DisplayName": "Extra options",
+        "Category": "Server:settings",
+        "Subcategory": "Game:casino:1",
+        "Description": "Options of the chosen game that have no field here, as --name=value separated by spaces. The game's README lists them. Clear this when changing games.",
+        "Keywords": "extra,options,arguments",
+        "FieldName": "ExtraOptions",
+        "InputType": "text",
+        "DefaultValue": "",
+        "ParamFieldName": "ExtraOptions",
+        "IncludeInCommandLine": false
+    }
+]
