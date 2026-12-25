@@ -1,0 +1,24 @@
+[
+    {
+        "UpdateStageName": "Create server binaries directory",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "CreateDirectory",
+        "UpdateSourceArgs": "{{$FullBaseDir}}"
+    },
+    {
+        "UpdateStageName": "Download the current Fear the Nock server (FLSReleases fear-the-nock-current release)",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://github.com/JDubbs89/FLSReleases/releases/download/fear-the-nock-current/fear-the-nock-linux-server.zip",
+        "UpdateSourceTarget": "{{$FullBaseDir}}",
+        "UnzipUpdateSource": true,
+        "OverwriteExistingFiles": true
+    },
+    {
+        "UpdateStageName": "Make the server executable",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "SetExecutableFlag",
+        "UpdateSourceArgs": "{{$FullBaseDir}}fear-the-nock-server.x86_64",
+        "SkipOnFailure": false
+    }
+]

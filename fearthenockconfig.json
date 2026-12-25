@@ -1,0 +1,32 @@
+[
+    {
+        "DisplayName": "Freaknock hears voices",
+        "Category": "Server:settings",
+        "Subcategory": "Freaknock:hearing:1",
+        "Description": "Players' real microphones attract Freaknock.",
+        "Keywords": "voice,microphone",
+        "FieldName": "hears_mic",
+        "InputType": "enum",
+        "ParamFieldName": "hears-mic",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "true": "On",
+            "false": "Off"
+        }
+    },
+    {
+        "DisplayName": "Freaknock mimics voices",
+        "Category": "Server:settings",
+        "Subcategory": "Freaknock:hearing:1",
+        "Description": "Freaknock sometimes repeats a short phrase a player said. Phrases are only kept in memory.",
+        "Keywords": "voice,mimic",
+        "FieldName": "mimic",
+        "InputType": "enum",
+        "ParamFieldName": "mimic",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "true": "On",
+            "false": "Off"
+        }
+    }
+]

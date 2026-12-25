@@ -1,0 +1,9 @@
+[
+    {
+        "Protocol": "UDP",
+        "Port": 7780,
+        "Ref": "GamePort",
+        "Name": "Game Port",
+        "Description": "UDP port players join on (address:port in the game's menu)"
+    }
+]
