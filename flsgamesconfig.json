@@ -7,12 +7,11 @@
         "Keywords": "game,switch",
         "FieldName": "Game",
         "InputType": "enum",
-        "DefaultValue": "card-table",
+        "DefaultValue": "fear-the-nock",
         "ParamFieldName": "Game",
         "IncludeInCommandLine": false,
         "Required": true,
         "EnumValues": {
-            "card-table": "Card Table",
             "fear-the-nock": "Fear the Nock",
             "cozy-game-night": "Fragnock's Cozy Game Night",
             "nockards": "Nockards"
