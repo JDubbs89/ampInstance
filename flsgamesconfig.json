@@ -34,11 +34,11 @@
         "DisplayName": "Server name",
         "Category": "Server:settings",
         "Subcategory": "Game:casino:1",
-        "Description": "The name players see, in games that show one.",
+        "Description": "The name players see, in games that show one. One word, without spaces: with spaces the server doesn't start (\"exactly 2 addresses required\").",
         "Keywords": "name",
         "FieldName": "ServerName",
         "InputType": "text",
-        "DefaultValue": "Fragnock server",
+        "DefaultValue": "Fragnock",
         "ParamFieldName": "server-name",
         "IncludeInCommandLine": true,
         "SkipIfEmpty": true
