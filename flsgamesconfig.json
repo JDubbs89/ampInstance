@@ -13,7 +13,8 @@
         "Required": true,
         "EnumValues": {
             "card-table": "Card Table",
-            "fear-the-nock": "Fear the Nock"
+            "fear-the-nock": "Fear the Nock",
+            "nockards": "Nockards"
         }
     },
     {
