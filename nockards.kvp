@@ -5,7 +5,7 @@ Meta.AarchSupport=Unknown
 Meta.Arch=x86_64
 Meta.Author=Nockards
 Meta.URL=
-Meta.DisplayImageSource=url:https://placehold.co/600x400/2a1838/ffc93c.png?text=Nockards
+Meta.DisplayImageSource=url:https://raw.githubusercontent.com/JDubbs89/FLSReleases/main/games/nockards/cover.png
 Meta.EndpointURIFormat=
 Meta.ConfigManifest=nockardsconfig.json
 Meta.MetaConfigManifest=nockardsmetaconfig.json
@@ -38,11 +38,11 @@ App.ExecutableLinux=/usr/bin/stdbuf
 App.WorkingDir=serverfiles
 App.LinuxCommandLineArgs=
 App.WindowsCommandLineArgs=
-App.CommandLineArgs=-oL {{$FullBaseDir}}nockards_server.x86_64 --headless -- --port {{$GamePort}} --data "{{$FullRootDir}}data" {{$FormattedArgs}}
+App.CommandLineArgs=-oL {{$FullBaseDir}}nockards-server.x86_64 --headless -- --port={{$GamePort}} --data-dir="{{$FullRootDir}}data" {{$FormattedArgs}}
 App.UseLinuxIOREDIR=False
 App.AppSettings={}
 App.EnvironmentVariables={"LD_LIBRARY_PATH":"{{$FullBaseDir}}linux64:{{$FullRootDir}}linux64:%LD_LIBRARY_PATH%"}
-App.CommandLineParameterFormat=--{0} "{1}"
+App.CommandLineParameterFormat=--{0}="{1}"
 App.CommandLineParameterDelimiter= 
 App.ExitMethod=String
 App.ExitMethodWindows=None
@@ -103,9 +103,9 @@ App.QuiesceSettleDelayMilliseconds=5000
 Console.FilterMatchRegex=
 Console.FilterMatchReplacement=
 Console.ThrowawayMessageRegex=^(Godot Engine v.*|\s*)$
-Console.AppReadyRegex=^\[READY\] listening on port \d+$
-Console.UserJoinRegex=^\[JOIN\] (?<username>.+)$
-Console.UserLeaveRegex=^\[LEAVE\] (?<username>.+)$
+Console.AppReadyRegex=^\[.+\] Server ready on UDP port \d+$
+Console.UserJoinRegex=^\[.+\] Player (?<username>.+?) joined from .+$
+Console.UserLeaveRegex=^\[.+\] Player (?<username>.+?) left .+$
 Console.UserChatRegex=
 Console.UpdateAvailableRegex=
 Console.PreConnectRegex=

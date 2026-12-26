@@ -6,20 +6,20 @@
         "UpdateSourceArgs": "{{$FullBaseDir}}"
     },
     {
-        "UpdateStageName": "Unpack nockards-server-linux.zip (upload it to the nockards folder first)",
+        "UpdateStageName": "Download the current Nockards server (FLSReleases nockards-current release)",
         "UpdateSourcePlatform": "Linux",
-        "UpdateSource": "ExtractArchive",
-        "UpdateSourceData": "nockards-server-linux.zip",
+        "UpdateSource": "FetchURL",
+        "UpdateSourceData": "https://github.com/JDubbs89/FLSReleases/releases/download/nockards-current/nockards-linux-server.zip",
         "UpdateSourceTarget": "{{$FullBaseDir}}",
+        "UnzipUpdateSource": true,
         "OverwriteExistingFiles": true,
-        "DeleteAfterExtract": false,
         "SkipOnFailure": false
     },
     {
         "UpdateStageName": "Make the server executable",
         "UpdateSourcePlatform": "Linux",
         "UpdateSource": "SetExecutableFlag",
-        "UpdateSourceArgs": "{{$FullBaseDir}}nockards_server.x86_64",
+        "UpdateSourceArgs": "{{$FullBaseDir}}nockards-server.x86_64",
         "SkipOnFailure": false
     }
 ]
